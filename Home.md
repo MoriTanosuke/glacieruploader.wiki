@@ -6,6 +6,11 @@ Upload
 You'll call the tool like this:
 
     java -jar glacieruploader.jar --endpoint https://glacier.eu-west-1.amazonaws.com --vault myvaultname --file /path/to/my/file.zip
+    
+    Starting to upload README.md...
+    Using endpoint https://glacier.eu-west-1.amazonaws.com
+    Starting upload of file.zip
+    Uploaded archive j7UL7pH46FJGhoAxNVDsdjhHs_GLSKGLd12Dq44dfiyTciW6DSCQubctUFEZ4nKWPrJzv_YoxPVK_TfdAuMCxiQIE3_zEGDg84luI0-tzWMusdfjKHG2ILuhJhK5PySOOaw
 
 This will return an archive id which you can use to retrieve the archive again later.
 
