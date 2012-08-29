@@ -1,6 +1,6 @@
 Open a *command-line* shell and run the following commands:
 
-    git://github.com/MoriTanosuke/glacieruploader.git
+    git clone git://github.com/MoriTanosuke/glacieruploader.git
     cd glacieruploader
     mvn package
 
