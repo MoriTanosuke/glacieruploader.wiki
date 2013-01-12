@@ -19,6 +19,7 @@ How to contribute
 
 * Fork the repository.
 * Check your formatter. I prefer spaces over tabs and I use the Java default syntax formatting.
+* Check your java compiler settings. We're still using java6.
 * Make your change. Think about the amount of changes you introduce.
 * Squash your commits. Send a pull request.
 
