@@ -27,4 +27,4 @@ How to contribute
 [1]: https://github.com/MoriTanosuke/glacieruploader/downloads
 [2]: http://www.java.com/de/download/
 [3]: http://aws.amazon.com/
-[4]: https://cringe.ci.cloudbees.com/job/glacieruploader/lastSuccessfulBuild/
+[4]: http://download.kopis.de.s3-website-eu-west-1.amazonaws.com/glacieruploader/index.html
