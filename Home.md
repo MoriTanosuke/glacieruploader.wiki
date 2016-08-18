@@ -7,7 +7,7 @@ Prerequisite
 Where to download
 =================
 
-Go to our CI server and [download the latest build][4].
+You can [download the latest build][4].
 
 How to use
 ==========
